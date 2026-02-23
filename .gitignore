@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.venv311/
+
+# Secrets
+.secrets/
+
+# Large/generated data
+output/
+Data/
+*.csv
